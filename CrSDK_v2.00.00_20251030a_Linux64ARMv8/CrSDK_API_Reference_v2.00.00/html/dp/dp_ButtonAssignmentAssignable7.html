@@ -1,0 +1,1581 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrDeviceProperty_ButtonAssignmentAssignable7 &mdash; Camera Remote SDK API Reference 1.13.00 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/my_theme.css?v=094b91e6" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="../_static/filter_table.css?v=1339a0f0" />
+      <link rel="stylesheet" type="text/css" href="../_static/header_orientation_vertical.css?v=92239068" />
+      <link rel="stylesheet" type="text/css" href="../_static/text.css?v=cf759f01" />
+      <link rel="stylesheet" type="text/css" href="../_static/sidebar_splitter.css?v=a2042d2c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=ac7d6f7c"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="../_static/copybutton.js?v=f281be69"></script>
+      <script src="../_static/filter_table.js?v=d019839d"></script>
+      <script src="../_static/sidebar_splitter.js?v=deb3b181"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="CrDeviceProperty_ButtonAssignmentAssignable8" href="dp_ButtonAssignmentAssignable8.html" />
+    <link rel="prev" title="CrDeviceProperty_ButtonAssignmentAssignable6" href="dp_ButtonAssignmentAssignable6.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="flex-container">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search" >
+
+            
+            
+            <a href="../index.html" class="icon icon-home">
+              Camera Remote SDK API Reference
+            </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+          </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+                <p class="caption" role="heading"><span class="caption-text">Introduction:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/document_history.html">Document history</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Release Notes:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../release_notes/2_00_00.html">Version 2.00.0</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#supporting-conditions">Supporting conditions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#api-list">API list</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#function-list">Function list</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#contents-transfer-with-remote-control">Contents Transfer with remote control</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#operation-sequence">Operation sequence</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#sample-code">Sample code</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../release_notes/2_00_00.html#callback-interface">Callback interface</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Instruction Manual</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/version_serial_number_providing_package.html">Version, Serial Number, Providing Package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/version_serial_number_providing_package.html#version"><strong>Version</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/version_serial_number_providing_package.html#serial-number"><strong>Serial number</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/version_serial_number_providing_package.html#providing-package"><strong>Providing Package</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../other/compatibility.html">Compatibility</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/compatibility.html#supporting-products-and-help-guide-urls"><strong>Supporting products and Help Guide URLs</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/compatibility.html#supporting-physical-layer"><strong>Supporting physical layer</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/compatibility.html#supporting-os"><strong>Supporting OS</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../other/environment_setup.html">Environment Setup</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#change-the-usb-bulk-transfer-rate"><strong>Change the USB Bulk Transfer Rate</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#camera-body-settings-for-usb-connection"><strong>Camera body settings for USB connection</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#install-the-device-driver-on-windows"><strong>Install the device driver on Windows</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#camera-body-settings-for-wired-lan-connection"><strong>Camera body settings for wired LAN connection</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#camera-body-settings-for-wired-lan-connection-by-ssh"><strong>Camera body settings for wired LAN connection by SSH</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#camera-body-settings-for-wireless-lan-connection"><strong>Camera body settings for wireless LAN connection</strong></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/environment_setup.html#library-files-used-for-controlmonitoring-and-movieplayback"><strong>Library files used for ControlMonitoring and MoviePlayback</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../other/uninstallation.html">Uninstallation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/uninstallation.html#delete-all-related-folders-and-files"><strong>Delete All related folders and files.</strong></a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">DOCUMENTATION</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../api_list/api_list.html">API list</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../function_list/function_list.html">Function List</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../op_flow_and_seq/op_flow_and_seq.html">Operation sequence and Sample code</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_initialize_and_release_camera_remote_sdk.html">Initialize and Release Camera Remote SDK</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_enumerate_cameras.html">Enumerate Cameras</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_create_camera_object_with_information_known_in_advance.html">Create a “Camera Object” with information known in advance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_connect_a_camera.html">Connect a Camera</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_disconnect_a_camera.html">Disconnect a Camera</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_changes_in_sdk_connection_status.html">Changes in Camera Remote SDK connection status</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_connect_disconnect_multiple_cameras.html">Connect/Disconnect multiple cameras</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_the_camera_properties.html">Get the Camera Properties</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_the_liveview_properties.html">Get the Live View Properties</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_device_properties_and_liveview_properties.html">Device Properties and Live View Properties</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_change_the_camera_properties.html">Change the Camera Properties</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_send_a_control_command.html">Send a Control Command</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_a_liveview_image.html">Get a Live View Image</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_capture_an_image_sequence.html">Capture an Image Sequence</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_change_the_store_image_folder_and_the_filename.html">Change the Store Image Folder and the File Name</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_the_menu_display_string.html">Get the menu display string</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_pull_out_content_stored_on_media_in_contents_transfer_mode.html">Pull out content stored on media in ContentsTransferMode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_pull_out_content_stored_on_media_in_remote_transfer_mode.html">Pull out content stored on media in RemoteTransferMode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_the_media_profile.html">Get the MediaProfile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_sdk_properties.html">SDK Properties</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_download_and_upload_setting_files.html">Download and upload setting files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_control_the_ftp_jobs.html">Control the FTP Jobs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_control_monitoring.html">Control Monitoring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_memorize_zoom_distance_and_focal_distance.html">Memorize Zoom Distance and Focal Distance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_get_osd_on_screen_display_image.html">Get OSD(On-Screen Display) Image</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_movie_playback.html">Movie Playback</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_remote_firmware_update.html">Remote Firmware Update</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_remote_firmware_update.html#precheck-firmware-update-status">Precheck firmware update status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_remote_firmware_update.html#receive-result-of-remote-firmware-update">Receive result of remote firmware update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_remote_firmware_update.html#upload-the-file-for-remote-firmware-update">Upload the file for remote firmware update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_remote_firmware_update.html#execute-remote-firmware-update">Execute remote firmware update</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_control_pan_tilt.html">Control Pan/Tilt</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_create_clear_ptzf_preset.html">Create/Clear PTZF Preset</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_create_clear_ptzf_preset.html#create-ptzf-preset">Create PTZF Preset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_create_clear_ptzf_preset.html#clear-ptzf-preset">Clear PTZF Preset</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_timezone_setting.html">Set/Get the TimeZone Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_timezone_setting.html#set-timezone-setting">Set TimeZone Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/op_timezone_setting.html#get-timezone-setting">Get TimeZone Setting</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_how_to_use_lens_information.html">How to use LensInformation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_delete_contents_remote_transfer.html">Delete Contents from Media by Contents Transfer with remote control mode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_set_eframing.html">Set Eframing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/op_set_eframing.html#update-eframing">Update Eframing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_afShooting.html">sample code - “AF Shooting”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_connect.html">sample code - “connect”</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../op_flow_and_seq/sample_connect.html#usage">usage:</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_connectMulti.html">sample code - “connect to multi-camera”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_ContentsTransferMode.html">sample code - “Pull out content in ContentsTransferMode”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_controlFTPJob.html">sample code - “control FTP job”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_CreateCameraObjectInfo.html">sample code - “CreateCameraObjectInfo”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_CustomGridLine.html">sample code - “upload CustomGridLine”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_downloadUploadSettingFile.html">sample code - “Download and upload setting files”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_eframing.html">sample code “set Eframing”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_FTPServerSetting.html">sample code - “FTPServerSetting”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_getLensInformation.html">sample code - “get LensInformation”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_getLiveViewAndOSD.html">sample code - “get Live view and OSD image”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_getLiveViewAndOSDhttp.html">sample code - “get Live view and OSD image with http”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_getSetDeviceProperty.html">sample code - “get/set device property, send command”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_monitoring.html">sample code - “control Monitoring”</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../op_flow_and_seq/sample_RemoteTransferMode.html">sample code - “pull/delete/playback content in RemoteTransferMode”</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../api_reference/api_reference.html">API Reference</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/initialize.html">Initialize</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/initialize.html#init">Init</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/release.html">Release</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/release.html#api-release">Release</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/camera_object.html">CameraObject</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/camera_object.html#enumcameraobjects">EnumCameraObjects</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/camera_object.html#createcameraobjectinfo">CreateCameraObjectInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/camera_object.html#createcameraobjectinfousbconnection">CreateCameraObjectInfoUSBConnection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/camera_object.html#createcameraobjectinfoethernetconnection">CreateCameraObjectInfoEthernetConnection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/camera_object.html#getfingerprint">GetFingerprint</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/connection.html">Connection</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/connection.html#connect">Connect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/connection.html#disconnect">Disconnect</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/device.html">Device</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device.html#releasedevice">ReleaseDevice</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/device_property.html">Device Property</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_property.html#getdeviceproperties">GetDeviceProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_property.html#getselectdeviceproperties">GetSelectDeviceProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_property.html#releasedeviceproperties">ReleaseDeviceProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_property.html#setdeviceproperty">SetDeviceProperty</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/send_command.html">Send Command</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/send_command.html#sendcommand">SendCommand</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/liveview.html">LiveView</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#getliveviewimage">GetLiveViewImage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#getliveviewimageinfo">GetLiveViewImageInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#getliveviewproperties">GetLiveViewProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#getselectliveviewproperties">GetSelectLiveViewProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#releaseliveviewproperties">ReleaseLiveViewProperties</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/liveview.html#getosdimage">GetOSDImage</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/device_setting.html">Device Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_setting.html#getdevicesetting">GetDeviceSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_setting.html#setdevicesetting">SetDeviceSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/device_setting.html#setsaveinfo">SetSaveInfo</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/sdk_version.html">SDK Version</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/sdk_version.html#getsdkversion">GetSDKVersion</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/sdk_serial_number.html">SDK Serial Number</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/sdk_serial_number.html#getsdkserial">GetSDKSerial</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/update_sdk_information.html">Update SDK Information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/update_sdk_information.html#editsdkinfo">EditSDKInfo</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/contents_transfer.html">Contents Transfer</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#getdatefolderlist">GetDateFolderList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#getcontentshandlelist">GetContentsHandleList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#getcontentsdetailinfo">GetContentsDetailInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#releasedatefolderlist">ReleaseDateFolderList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#releasecontentshandlelist">ReleaseContentsHandleList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#pullcontentsfile">PullContentsFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer.html#getcontentsthumbnailimage">GetContentsThumbnailImage</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html">Contents Transfer with remote control</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercaptureddatelist">GetRemoteTransferCapturedDateList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercontentsinfolist">GetRemoteTransferContentsInfoList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercontentsdata">GetRemoteTransferContentsData</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercontentsdatafile">GetRemoteTransferContentsDataFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#controlgetremotetransfercontentsdatafile">ControlGetRemoteTransferContentsDataFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercontentscompresseddata">GetRemoteTransferContentsCompressedData</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#getremotetransfercontentscompresseddatafile">GetRemoteTransferContentsCompressedDataFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#releaseremotetransfercaptureddatelist">ReleaseRemoteTransferCapturedDateList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#releaseremotetransfercontentsinfolist">ReleaseRemoteTransferContentsInfoList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/contents_transfer_with_remote_control.html#deleteremotetransfercontentsfile">DeleteRemoteTransferContentsFile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/display_string.html">Display string</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/display_string.html#requestdisplaystringlist">RequestDisplayStringList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/display_string.html#getdisplaystringtypes">GetDisplayStringTypes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/display_string.html#getdisplaystringlist">GetDisplayStringList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/display_string.html#releasedisplaystringtypes">ReleaseDisplayStringTypes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/display_string.html#releasedisplaystringlist">ReleaseDisplayStringList</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/setting_file.html">Setting file</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/setting_file.html#downloadsettingfile">DownloadSettingFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/setting_file.html#uploadsettingfile">UploadSettingFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/setting_file.html#importlutfile">ImportLUTFile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/media_profile.html">MediaProfile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/media_profile.html#getmediaprofile">GetMediaProfile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/media_profile.html#releasemediaprofile">ReleaseMediaProfile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/lens_information.html">Lens information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#requestlensinformation">RequestLensInformation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#getlensinformation">GetLensInformation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#releaselensinformation">ReleaseLensInformation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#requestzoomandfocuspreset">RequestZoomAndFocusPreset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#getzoomandfocuspreset">GetZoomAndFocusPreset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/lens_information.html#releasezoomandfocuspreset">ReleaseZoomAndFocusPreset</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/ftp_information_for_ILME_FX6_MPC_2610_PXW_Z200_and_HXR-NX800.html">FTP information for ILME-FX6, MPC-2610, PXW-Z200 and HXR-NX800</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_ILME_FX6_MPC_2610_PXW_Z200_and_HXR-NX800.html#requestftpjoblist">RequestFTPJobList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_ILME_FX6_MPC_2610_PXW_Z200_and_HXR-NX800.html#getftpjoblist">GetFTPJobList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_ILME_FX6_MPC_2610_PXW_Z200_and_HXR-NX800.html#releaseftpjoblist">ReleaseFTPJobList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_ILME_FX6_MPC_2610_PXW_Z200_and_HXR-NX800.html#controlftpjoblist">ControlFTPJobList</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html">FTP information for Other models</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html#requestftpserversettinglist">RequestFTPServerSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html#getftpserversettinglist">GetFTPServerSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html#releaseftpserversettinglist">ReleaseFTPServerSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html#setftpserversetting">SetFTPServerSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/ftp_information_for_other_models.html#requestftptransferresult">RequestFTPTransferResult</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/operation_result_information.html">OperationResult information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/operation_result_information.html#getcrsdkoperationresultssupported">GetCRSDKOperationResultsSupported</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/operation_result_information.html#releasecrsdkoperationresultssupported">ReleaseCRSDKOperationResultsSupported</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/monitoring.html">Monitoring</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/monitoring.html#setmonitoringdeliverysetting">SetMonitoringDeliverySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/monitoring.html#getmonitoringdeliverysetting">GetMonitoringDeliverySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/monitoring.html#releasemonitoringdeliverysetting">ReleaseMonitoringDeliverySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/monitoring.html#controlmonitoring">ControlMonitoring</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/movie_playback.html">Movie Playback</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#setmovieplaybacksetting">SetMoviePlaybackSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#getmovieplaybacksetting">GetMoviePlaybackSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#releasemovieplaybacksetting">ReleaseMoviePlaybackSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#controlmovieplayback">ControlMoviePlayback</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#requestmovieplaybackstatus">RequestMoviePlaybackStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/movie_playback.html#getmovieplaybackstatus">GetMoviePlaybackStatus</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/remote_firmware_update.html">Remote Firmware Update</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#precheckfirmwareupdate">PrecheckFirmwareUpdate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#uploadpartialfile">UploadPartialFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#cancelfirmwareupload">CancelFirmwareUpload</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#requestfirmwareupdaterinfo">RequestFirmwareUpdaterInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#startfirmwareupdate">StartFirmwareUpdate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/remote_firmware_update.html#cruploadpartialdatatype">CrUploadPartialDataType</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/control_pan_tilt.html">ControlPTZF</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/preset_ptzf_clear.html">PresetPTZFClear</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/preset_ptzf_set.html">PresetPTZFSet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/set_timezone_setting.html">SetTimeZoneSetting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/request_timezone_setting.html">RequestTimeZoneSetting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/get_timezone_setting.html">GetTimeZoneSetting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/eframing.html">Eframing</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/eframing.html#executeeframing">ExecuteEframing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/eframing.html#updateeframingarea">UpdateEframingArea</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/stream_setting.html">Stream Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/stream_setting.html#requeststreamsettinglist">RequestStreamSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/stream_setting.html#getstreamsettinglist">GetStreamSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/stream_setting.html#releasestreamsettinglist">ReleaseStreamSettingList</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/stream_setting.html#setstreamsettinglist">SetStreamSettingList</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/scene_file.html">Scene file</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/scene_file.html#uploadscenefile">UploadSceneFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/scene_file.html#downloadscenefile">DownloadSceneFile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../api_reference/upload_custom_grid_line_file.html">Upload Custom Grid Line File</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api_reference/upload_custom_grid_line_file.html#uploadcustomgridlinefile">UploadCustomGridLineFile</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../class/class.html">Class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../class/live_view.html">Live View</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crliveviewproperty">CrLiveViewProperty</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crfocusframeinfo">CrFocusFrameInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crmagposinfo">CrMagPosInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crfaceframeinfo">CrFaceFrameInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crtrackingframeinfo">CrTrackingFrameInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crlevelinfo">CrLevelInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crimageinfo">CrImageInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crimagedatablock">CrImageDataBlock</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/live_view.html#crframingframeinfo">CrFramingFrameInfo</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/osd_image.html">OSD Image</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/osd_image.html#crosdimagedatablock">CrOSDImageDataBlock</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/osd_image.html#crosdimagemetainfo">CrOSDImageMetaInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/osd_image.html#crislvposexist">CrIsLvPosExist</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/device_setting.html">Device Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/device_setting.html#settingkey">SettingKey</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/device_setting.html#crdevicesetting">CrDeviceSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/device_setting.html#crpartialfile">CrPartialFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/device_setting.html#crgetosdimageintervaltimetype">CrGetOSDImageIntervalTimeType</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/contents_transfer.html">Contents Transfer</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer.html#crmtpfolderinfo">CrMtpFolderInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer.html#crmtpcontentsinfo">CrMtpContentsInfo</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html">Contents Transfer with remote control</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcapturedate">CrCaptureDate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsinfo">CrContentsInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile">CrContentsFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-imageparam">CrContentsFile_ImageParam</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-videoparam">CrContentsFile_VideoParam</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-audioparam">CrContentsFile_AudioParam</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-thumbparam">CrContentsFile_ThumbParam</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-imageparamex">CrContentsFile_ImageParamEx</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crgetcontentsinfolisttype">CrGetContentsInfoListType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crgetcontentsdatacontroltype">CrGetContentsDataControlType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crgetcontentscompresseddatatype">CrGetContentsCompressedDataType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsinfo-contenttype">CrContentsInfo_ContentType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsinfo-grouptype">CrContentsInfo_GroupType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsinfo-rating">CrContentsInfo_Rating</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-fileformat">CrContentsFile_FileFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-videocodec">CrContentsFile_VideoCodec</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-gopstructure">CrContentsFile_GopStructure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-aspectratio">CrContentsFile_AspectRatio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-colorformat">CrContentsFile_ColorFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-scantype">CrContentsFile_ScanType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-profileindication">CrContentsFile_ProfileIndication</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-rdd18metacapturegammaequation">CrContentsFile_Rdd18metaCaptureGammaEquation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-rdd18metacolorprimaries">CrContentsFile_Rdd18metaColorPrimaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-rdd18metacodingequations">CrContentsFile_Rdd18metaCodingEquations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-audiocodec">CrContentsFile_AudioCodec</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/contents_transfer_with_remote_control.html#crcontentsfile-numberofchannels">CrContentsFile_NumberOfChannels</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/display_string.html">Display string</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/display_string.html#crdisplaystringlistinfo">CrDisplayStringListInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/display_string.html#crdisplaystringtype">CrDisplayStringType</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/media_profile.html">MediaProfile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/media_profile.html#crmediaprofileinfo">CrMediaProfileInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/media_profile.html#crmediaprofile">CrMediaProfile</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/lens_information.html">Lens Information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crlensinformation">CrLensInformation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crlensinformationtype">CrLensInformationType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crzoomandfocuspresetinfo">CrZoomAndFocusPresetInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crzoomandfocuspresetexist">CrZoomAndFocusPresetExist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crzoomandfocuspresetzoomonlyenablestatus">CrZoomAndFocusPresetZoomOnlyEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/lens_information.html#crzoomandfocuspresetzoomonlyvalue">CrZoomAndFocusPresetZoomOnlyValue</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/ftp_information.html">FTP Information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserversetting">CrFTPServerSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverservicetype">CrFTPServerServiceType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverpasswordexists">CrFTPServerPasswordExists</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverpassivemode">CrFTPServerPassiveMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverusingsecureprotocol">CrFTPServerUsingSecureProtocol</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverdirectoryhierarchytype">CrFTPServerDirectoryHierarchyType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserversamenamefileoverwritetype">CrFTPServerSameNameFileOverwriteType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpserverrootcertificateerrorsetting">CrFTPServerRootCertificateErrorSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobinfo">CrFTPJobInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobsetting">CrFTPJobSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobcontroltype">CrFTPJobControlType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobtrimtype">CrFTPJobTrimType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobslotid">CrFTPJobSlotId</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobstatus">CrFTPJobStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobcompleteaction">CrFTPJobCompleteAction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/ftp_information.html#crftpjobdeleteaction">CrFTPJobDeleteAction</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/operation_result_information.html">OperationResult Information</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/operation_result_information.html#croperationresultsupportedinfo">CrOperationResultSupportedInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/operation_result_information.html#crsdkapi">CrSdkApi</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/monitoring.html">Monitoring</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringdeliverysetting">CrMonitoringDeliverySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringdeliverytype">CrMonitoringDeliveryType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringoperation">CrMonitoringOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringformat-deliveryimagequalitylevel">CrMonitoringFormat_DeliveryImageQualityLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringformat">CrMonitoringFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringformat-videocodec">CrMonitoringFormat_VideoCodec</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringformat-resolution">CrMonitoringFormat_Resolution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/monitoring.html#crmonitoringformat-framerate">CrMonitoringFormat_FrameRate</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/movie_playback.html">Movie Playback</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/movie_playback.html#crmovieplaybacksetting">CrMoviePlaybackSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/movie_playback.html#crmovieplaybackcontroltype">CrMoviePlaybackControlType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/movie_playback.html#crmovieplaybackstatus">CrMoviePlaybackStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/movie_playback.html#crmovieplaybackdatatype">CrMoviePlaybackDataType</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/control_pan_tilt.html">Control Pan/Tilt</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crptzfcontroltype">CrPTZFControlType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crptzfsetting">CrPTZFSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crdrivepansetting">CrDrivePanSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crdrivetiltsetting">CrDriveTiltSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crpresetptzfsettingtype">CrPresetPTZFSettingType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/control_pan_tilt.html#crpresetptzfthumbnail">CrPresetPTZFThumbnail</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/timezone_setting.html">TimeZone Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crtimezonesetting">CrTimeZoneSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crdatetimesetting">CrDateTimeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crareasetting">CrAreaSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crdaylightsetting">CrDaylightSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crtimezonesettingexists">CrTimeZoneSettingExists</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/timezone_setting.html#crdaylightsavings">CrDaylightSavings</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/eframing.html">Eframing</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/eframing.html#creframinginfo">CrEframingInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/eframing.html#creframingrectangle">CrEframingRectangle</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../class/stream_setting.html">Stream Setting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../class/stream_setting.html#crvideostreamsetting">CrVideoStreamSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../class/stream_setting.html#crvideostreamsettingprotocol">CrVideoStreamSettingProtocol</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../command/command.html">Command</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../command/command.html#crcommandid">CrCommandId</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_APS_C_or_Full_Switching.html">CrCommandId_APS_C_or_Full_Switching</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CameraSettingsReset.html">CrCommandId_CameraSettingsReset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CameraStandBy.html">CrCommandId_CameraStandBy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CancelContentsTransfer.html">CrCommandId_CancelContentsTransfer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CancelFocusPosition.html">CrCommandId_CancelFocusPosition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CancelMediaFormat.html">CrCommandId_CancelMediaFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CancelRemoteTouchOperation.html">CrCommandId_CancelRemoteTouchOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CancelZoomPosition.html">CrCommandId_CancelZoomPosition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_ContinuousShootingSpotBoost.html">CrCommandId_ContinuousShootingSpotBoost</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_CreativeLookReset.html">CrCommandId_CreativeLookReset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_FlickerScan.html">CrCommandId_FlickerScan</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_ForcedFileNumberReset.html">CrCommandId_ForcedFileNumberReset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_MediaFormat.html">CrCommandId_MediaFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_MediaQuickFormat.html">CrCommandId_MediaQuickFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_MovieRecButtonToggle.html">CrCommandId_MovieRecButtonToggle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_MovieRecButtonToggle2.html">CrCommandId_MovieRecButtonToggle2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_MovieRecord.html">CrCommandId_MovieRecord</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_PictureProfileReset.html">CrCommandId_PictureProfileReset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_PixelMapping.html">CrCommandId_PixelMapping</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_PowerOff.html">CrCommandId_PowerOff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_PowerOn.html">CrCommandId_PowerOn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_Release.html">CrCommandId_Release</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyCancelBackButton.html">CrCommandId_RemoteKeyCancelBackButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyDisplayButton.html">CrCommandId_RemoteKeyDisplayButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyDown.html">CrCommandId_RemoteKeyDown</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyLeft.html">CrCommandId_RemoteKeyLeft</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyLeftDown.html">CrCommandId_RemoteKeyLeftDown</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyLeftUp.html">CrCommandId_RemoteKeyLeftUp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyMenuButton.html">CrCommandId_RemoteKeyMenuButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyRight.html">CrCommandId_RemoteKeyRight</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyRightDown.html">CrCommandId_RemoteKeyRightDown</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyRightUp.html">CrCommandId_RemoteKeyRightUp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeySet.html">CrCommandId_RemoteKeySet</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_RemoteKeyUp.html">CrCommandId_RemoteKeyUp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_ResetMultiMatrix.html">CrCommandId_ResetMultiMatrix</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_S1andRelease.html">CrCommandId_S1andRelease</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_SensorCleaning.html">CrCommandId_SensorCleaning</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_StreamButton.html">CrCommandId_StreamButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_TimeCodePresetReset.html">CrCommandId_TimeCodePresetReset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_TrackingOnAndAFOn.html">CrCommandId_TrackingOnAndAFOn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../command/CrCommandId_UserBitPresetReset.html">CrCommandId_UserBitPresetReset</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="device_property.html">Device Property</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="device_property.html#crdeviceproperty">CrDeviceProperty</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="dp_AEL.html">CrDeviceProperty_AEL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFAreaPositionAF_C.html">CrDeviceProperty_AFAreaPositionAF_C</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFAreaPositionAF_S.html">CrDeviceProperty_AFAreaPositionAF_S</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFAssist.html">CrDeviceProperty_AFAssist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFFreeSizeAndPositionSetting.html">CrDeviceProperty_AFFreeSizeAndPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFIlluminator.html">CrDeviceProperty_AFIlluminator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFInFocusMagnifier.html">CrDeviceProperty_AFInFocusMagnifier</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFSubjShiftSens.html">CrDeviceProperty_AFSubjShiftSens</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFTrackForSpeedChange.html">CrDeviceProperty_AFTrackForSpeedChange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFTrackingSensitivity.html">CrDeviceProperty_AFTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFTransitionSpeed.html">CrDeviceProperty_AFTransitionSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AFWithShutter.html">CrDeviceProperty_AFWithShutter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AF_Area_Position.html">CrDeviceProperty_AF_Area_Position</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_APS_C_S35.html">CrDeviceProperty_APS_C_S35</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_APS_C_or_Full_SwitchingEnableStatus.html">CrDeviceProperty_APS_C_or_Full_SwitchingEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_APS_C_or_Full_SwitchingSetting.html">CrDeviceProperty_APS_C_or_Full_SwitchingSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AWB.html">CrDeviceProperty_AWB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AWBL.html">CrDeviceProperty_AWBL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AmountOfDefocusSetting.html">CrDeviceProperty_AmountOfDefocusSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AntidustShutterWhenPowerOff.html">CrDeviceProperty_AntidustShutterWhenPowerOff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ApertureDriveInAF.html">CrDeviceProperty_ApertureDriveInAF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AreaTimeZoneSettingVersion.html">CrDeviceProperty_AreaTimeZoneSettingVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AspectRatio.html">CrDeviceProperty_AspectRatio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton1.html">CrDeviceProperty_AssignableButton1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton10.html">CrDeviceProperty_AssignableButton10</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton11.html">CrDeviceProperty_AssignableButton11</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton2.html">CrDeviceProperty_AssignableButton2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton3.html">CrDeviceProperty_AssignableButton3</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton4.html">CrDeviceProperty_AssignableButton4</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton5.html">CrDeviceProperty_AssignableButton5</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton6.html">CrDeviceProperty_AssignableButton6</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton7.html">CrDeviceProperty_AssignableButton7</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton8.html">CrDeviceProperty_AssignableButton8</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButton9.html">CrDeviceProperty_AssignableButton9</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator1.html">CrDeviceProperty_AssignableButtonIndicator1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator10.html">CrDeviceProperty_AssignableButtonIndicator10</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator11.html">CrDeviceProperty_AssignableButtonIndicator11</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator2.html">CrDeviceProperty_AssignableButtonIndicator2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator3.html">CrDeviceProperty_AssignableButtonIndicator3</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator4.html">CrDeviceProperty_AssignableButtonIndicator4</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator5.html">CrDeviceProperty_AssignableButtonIndicator5</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator6.html">CrDeviceProperty_AssignableButtonIndicator6</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator7.html">CrDeviceProperty_AssignableButtonIndicator7</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator8.html">CrDeviceProperty_AssignableButtonIndicator8</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AssignableButtonIndicator9.html">CrDeviceProperty_AssignableButtonIndicator9</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInput1TypeSelect.html">CrDeviceProperty_AudioInput1TypeSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInput2TypeSelect.html">CrDeviceProperty_AudioInput2TypeSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH1InputSelect.html">CrDeviceProperty_AudioInputCH1InputSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH1Level.html">CrDeviceProperty_AudioInputCH1Level</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH1LevelControl.html">CrDeviceProperty_AudioInputCH1LevelControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH1WindFilter.html">CrDeviceProperty_AudioInputCH1WindFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH2InputSelect.html">CrDeviceProperty_AudioInputCH2InputSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH2Level.html">CrDeviceProperty_AudioInputCH2Level</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH2LevelControl.html">CrDeviceProperty_AudioInputCH2LevelControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH2WindFilter.html">CrDeviceProperty_AudioInputCH2WindFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH3InputSelect.html">CrDeviceProperty_AudioInputCH3InputSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH3Level.html">CrDeviceProperty_AudioInputCH3Level</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH3LevelControl.html">CrDeviceProperty_AudioInputCH3LevelControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH3WindFilter.html">CrDeviceProperty_AudioInputCH3WindFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH4InputSelect.html">CrDeviceProperty_AudioInputCH4InputSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH4Level.html">CrDeviceProperty_AudioInputCH4Level</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH4LevelControl.html">CrDeviceProperty_AudioInputCH4LevelControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputCH4WindFilter.html">CrDeviceProperty_AudioInputCH4WindFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioInputMasterLevel.html">CrDeviceProperty_AudioInputMasterLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioLevelDisplay.html">CrDeviceProperty_AudioLevelDisplay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioRecording.html">CrDeviceProperty_AudioRecording</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioSignals.html">CrDeviceProperty_AudioSignals</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioSignalsStartEnd.html">CrDeviceProperty_AudioSignalsStartEnd</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioSignalsVolume.html">CrDeviceProperty_AudioSignalsVolume</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioStreamBitDepth.html">CrDeviceProperty_AudioStreamBitDepth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioStreamChannel.html">CrDeviceProperty_AudioStreamChannel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioStreamCodecType.html">CrDeviceProperty_AudioStreamCodecType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AudioStreamSamplingFrequency.html">CrDeviceProperty_AudioStreamSamplingFrequency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoFocusHold.html">CrDeviceProperty_AutoFocusHold</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoPowerOffTemperature.html">CrDeviceProperty_AutoPowerOffTemperature</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoRecognitionTargetCandidates.html">CrDeviceProperty_AutoRecognitionTargetCandidates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoRecognitionTargetSetting.html">CrDeviceProperty_AutoRecognitionTargetSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoReview.html">CrDeviceProperty_AutoReview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoSlowShutter.html">CrDeviceProperty_AutoSlowShutter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_AutoSwitchMedia.html">CrDeviceProperty_AutoSwitchMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BaseISOSwitchEI.html">CrDeviceProperty_BaseISOSwitchEI</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BaseLookAppliedofPlayback.html">CrDeviceProperty_BaseLookAppliedofPlayback</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BaseLookImportOperationEnableStatus.html">CrDeviceProperty_BaseLookImportOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BaseLookNameofPlayback.html">CrDeviceProperty_BaseLookNameofPlayback</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BaseLookValue.html">CrDeviceProperty_BaseLookValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BatteryLevel.html">CrDeviceProperty_BatteryLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BatteryRemain.html">CrDeviceProperty_BatteryRemain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BatteryRemainDisplayUnit.html">CrDeviceProperty_BatteryRemainDisplayUnit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BatteryRemainingInMinutes.html">CrDeviceProperty_BatteryRemainingInMinutes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BatteryRemainingInVoltage.html">CrDeviceProperty_BatteryRemainingInVoltage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BodyKeyLock.html">CrDeviceProperty_BodyKeyLock</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BodySerialNumber.html">CrDeviceProperty_BodySerialNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BracketOrder.html">CrDeviceProperty_BracketOrder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BulbExposureTimeSetting.html">CrDeviceProperty_BulbExposureTimeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_BulbTimerSetting.html">CrDeviceProperty_BulbTimerSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable1.html">CrDeviceProperty_ButtonAssignmentAssignable1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable10.html">CrDeviceProperty_ButtonAssignmentAssignable10</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable11.html">CrDeviceProperty_ButtonAssignmentAssignable11</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable2.html">CrDeviceProperty_ButtonAssignmentAssignable2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable3.html">CrDeviceProperty_ButtonAssignmentAssignable3</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable4.html">CrDeviceProperty_ButtonAssignmentAssignable4</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable5.html">CrDeviceProperty_ButtonAssignmentAssignable5</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable6.html">CrDeviceProperty_ButtonAssignmentAssignable6</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">CrDeviceProperty_ButtonAssignmentAssignable7</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable8.html">CrDeviceProperty_ButtonAssignmentAssignable8</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentAssignable9.html">CrDeviceProperty_ButtonAssignmentAssignable9</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ButtonAssignmentLensAssignable1.html">CrDeviceProperty_ButtonAssignmentLensAssignable1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CallSetting.html">CrDeviceProperty_CallSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraButtonFunction.html">CrDeviceProperty_CameraButtonFunction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraButtonFunctionMulti.html">CrDeviceProperty_CameraButtonFunctionMulti</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraButtonFunctionStatus.html">CrDeviceProperty_CameraButtonFunctionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraDialFunction.html">CrDeviceProperty_CameraDialFunction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraEframing.html">CrDeviceProperty_CameraEframing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraErrorCautionStatus.html">CrDeviceProperty_CameraErrorCautionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraLeverFunction.html">CrDeviceProperty_CameraLeverFunction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraOperatingMode.html">CrDeviceProperty_CameraOperatingMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraPowerStatus.html">CrDeviceProperty_CameraPowerStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraSetting_ReadOperationEnableStatus.html">CrDeviceProperty_CameraSetting_ReadOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraSetting_SaveOperationEnableStatus.html">CrDeviceProperty_CameraSetting_SaveOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraSetting_SaveRead_State.html">CrDeviceProperty_CameraSetting_SaveRead_State</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraSettingsResetEnableStatus.html">CrDeviceProperty_CameraSettingsResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraShakeStatus.html">CrDeviceProperty_CameraShakeStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CameraSystemErrorInfo.html">CrDeviceProperty_CameraSystemErrorInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CancelRemoteTouchOperationEnableStatus.html">CrDeviceProperty_CancelRemoteTouchOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Cancel_Media_FormatEnableStatus.html">CrDeviceProperty_Cancel_Media_FormatEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CinematicVlogAFTransitionSpeed.html">CrDeviceProperty_CinematicVlogAFTransitionSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CinematicVlogLook.html">CrDeviceProperty_CinematicVlogLook</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CinematicVlogMood.html">CrDeviceProperty_CinematicVlogMood</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CinematicVlogSetting.html">CrDeviceProperty_CinematicVlogSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ColorSpace.html">CrDeviceProperty_ColorSpace</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ColorTuningAB.html">CrDeviceProperty_ColorTuningAB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ColorTuningGM.html">CrDeviceProperty_ColorTuningGM</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Colortemp.html">CrDeviceProperty_Colortemp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ColortempStep.html">CrDeviceProperty_ColortempStep</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CompressionFileFormatStill.html">CrDeviceProperty_CompressionFileFormatStill</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContentsTransferCancelEnableStatus.html">CrDeviceProperty_ContentsTransferCancelEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContentsTransferProgress.html">CrDeviceProperty_ContentsTransferProgress</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContentsTransferStatus.html">CrDeviceProperty_ContentsTransferStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpeedInElectricShutterHi.html">CrDeviceProperty_ContinuousShootingSpeedInElectricShutterHi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpeedInElectricShutterHiPlus.html">CrDeviceProperty_ContinuousShootingSpeedInElectricShutterHiPlus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpeedInElectricShutterLo.html">CrDeviceProperty_ContinuousShootingSpeedInElectricShutterLo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpeedInElectricShutterMid.html">CrDeviceProperty_ContinuousShootingSpeedInElectricShutterMid</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpotBoostEnableStatus.html">CrDeviceProperty_ContinuousShootingSpotBoostEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpotBoostFrameSpeed.html">CrDeviceProperty_ContinuousShootingSpotBoostFrameSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ContinuousShootingSpotBoostStatus.html">CrDeviceProperty_ContinuousShootingSpotBoostStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ControlForHDMI.html">CrDeviceProperty_ControlForHDMI</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreateNewFolder.html">CrDeviceProperty_CreateNewFolder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreateNewFolderEnableStatus.html">CrDeviceProperty_CreateNewFolderEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook.html">CrDeviceProperty_CreativeLook</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLookResetEnableStatus.html">CrDeviceProperty_CreativeLookResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Clarity.html">CrDeviceProperty_CreativeLook_Clarity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Contrast.html">CrDeviceProperty_CreativeLook_Contrast</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_CustomLook.html">CrDeviceProperty_CreativeLook_CustomLook</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Fade.html">CrDeviceProperty_CreativeLook_Fade</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Highlights.html">CrDeviceProperty_CreativeLook_Highlights</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Saturation.html">CrDeviceProperty_CreativeLook_Saturation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Shadows.html">CrDeviceProperty_CreativeLook_Shadows</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_Sharpness.html">CrDeviceProperty_CreativeLook_Sharpness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CreativeLook_SharpnessRange.html">CrDeviceProperty_CreativeLook_SharpnessRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CurrentSceneFileEdited.html">CrDeviceProperty_CurrentSceneFileEdited</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomGridLineFileCommandVersion.html">CrDeviceProperty_CustomGridLineFileCommandVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capturable_Area.html">CrDeviceProperty_CustomWB_Capturable_Area</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capture.html">CrDeviceProperty_CustomWB_Capture</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capture_Frame_Size.html">CrDeviceProperty_CustomWB_Capture_Frame_Size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capture_Operation.html">CrDeviceProperty_CustomWB_Capture_Operation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capture_Standby.html">CrDeviceProperty_CustomWB_Capture_Standby</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Capture_Standby_Cancel.html">CrDeviceProperty_CustomWB_Capture_Standby_Cancel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Execution_State.html">CrDeviceProperty_CustomWB_Execution_State</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_CustomWB_Size_Setting.html">CrDeviceProperty_CustomWB_Size_Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DCVoltage.html">CrDeviceProperty_DCVoltage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DRO.html">CrDeviceProperty_DRO</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DateTime_Settings.html">CrDeviceProperty_DateTime_Settings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DeSqueezeDisplayRatio.html">CrDeviceProperty_DeSqueezeDisplayRatio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DebugMode.html">CrDeviceProperty_DebugMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DefaultAFFreeSizeAndPositionSetting.html">CrDeviceProperty_DefaultAFFreeSizeAndPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DeleteContentOperationEnableStatusSLOT1.html">CrDeviceProperty_DeleteContentOperationEnableStatusSLOT1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DeleteContentOperationEnableStatusSLOT2.html">CrDeviceProperty_DeleteContentOperationEnableStatusSLOT2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DeleteUserBaseLook.html">CrDeviceProperty_DeleteUserBaseLook</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DepthOfFieldAdjustmentInterlockingMode.html">CrDeviceProperty_DepthOfFieldAdjustmentInterlockingMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DepthOfFieldAdjustmentMode.html">CrDeviceProperty_DepthOfFieldAdjustmentMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DeviceOverheatingState.html">CrDeviceProperty_DeviceOverheatingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DifferentSetForSQMovie.html">CrDeviceProperty_DifferentSetForSQMovie</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DigitalExtenderMagnificationSetting.html">CrDeviceProperty_DigitalExtenderMagnificationSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DigitalZoomScale.html">CrDeviceProperty_DigitalZoomScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DispMode.html">CrDeviceProperty_DispMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DispModeCandidate.html">CrDeviceProperty_DispModeCandidate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DispModeSetting.html">CrDeviceProperty_DispModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DisplayQualityFinder.html">CrDeviceProperty_DisplayQualityFinder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DisplayedMenuStatus.html">CrDeviceProperty_DisplayedMenuStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_DriveMode.html">CrDeviceProperty_DriveMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingAutoFraming.html">CrDeviceProperty_EframingAutoFraming</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingCommandVersion.html">CrDeviceProperty_EframingCommandVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingHDMICrop.html">CrDeviceProperty_EframingHDMICrop</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingModeAuto.html">CrDeviceProperty_EframingModeAuto</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingProductionEffect.html">CrDeviceProperty_EframingProductionEffect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingRecordingImageCrop.html">CrDeviceProperty_EframingRecordingImageCrop</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingScaleAuto.html">CrDeviceProperty_EframingScaleAuto</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingSpeedAuto.html">CrDeviceProperty_EframingSpeedAuto</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingSpeedPTZ.html">CrDeviceProperty_EframingSpeedPTZ</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingTrackingStartMode.html">CrDeviceProperty_EframingTrackingStartMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EframingType.html">CrDeviceProperty_EframingType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ElectricFrontCurtainShutter.html">CrDeviceProperty_ElectricFrontCurtainShutter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EmbedLUTFile.html">CrDeviceProperty_EmbedLUTFile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_EnlargeScreenSetting.html">CrDeviceProperty_EnlargeScreenSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExposureBiasCompensation.html">CrDeviceProperty_ExposureBiasCompensation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExposureCtrlType.html">CrDeviceProperty_ExposureCtrlType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExposureIndex.html">CrDeviceProperty_ExposureIndex</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExposureProgramMode.html">CrDeviceProperty_ExposureProgramMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExposureStep.html">CrDeviceProperty_ExposureStep</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExtendedInterfaceMode.html">CrDeviceProperty_ExtendedInterfaceMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ExtendedShutterSpeed.html">CrDeviceProperty_ExtendedShutterSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FEL.html">CrDeviceProperty_FEL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FNumber.html">CrDeviceProperty_FNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPJobListDataVersion.html">CrDeviceProperty_FTPJobListDataVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPServerSettingOperationEnableStatus.html">CrDeviceProperty_FTPServerSettingOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPServerSettingVersion.html">CrDeviceProperty_FTPServerSettingVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPTransferSetting_ReadOperationEnableStatus.html">CrDeviceProperty_FTPTransferSetting_ReadOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPTransferSetting_SaveOperationEnableStatus.html">CrDeviceProperty_FTPTransferSetting_SaveOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTPTransferSetting_SaveRead_State.html">CrDeviceProperty_FTPTransferSetting_SaveRead_State</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_AutoTransfer.html">CrDeviceProperty_FTP_AutoTransfer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_AutoTransferTarget.html">CrDeviceProperty_FTP_AutoTransferTarget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_AutoTransferTarget_StillImage.html">CrDeviceProperty_FTP_AutoTransferTarget_StillImage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_ConnectionErrorInfo.html">CrDeviceProperty_FTP_ConnectionErrorInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_ConnectionStatus.html">CrDeviceProperty_FTP_ConnectionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_Function.html">CrDeviceProperty_FTP_Function</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_PowerSave.html">CrDeviceProperty_FTP_PowerSave</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_TransferStillImageQualitySize.html">CrDeviceProperty_FTP_TransferStillImageQualitySize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FTP_TransferTarget.html">CrDeviceProperty_FTP_TransferTarget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FaceEyeDetectionAFStatus.html">CrDeviceProperty_FaceEyeDetectionAFStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FaceEyeFrameDisplay.html">CrDeviceProperty_FaceEyeFrameDisplay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FacePriorityInMultiMetering.html">CrDeviceProperty_FacePriorityInMultiMetering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FileSettingsCameraId.html">CrDeviceProperty_FileSettingsCameraId</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FileSettingsCameraPosition.html">CrDeviceProperty_FileSettingsCameraPosition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FileSettingsReelNumber.html">CrDeviceProperty_FileSettingsReelNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FileSettingsTitleNameSettings.html">CrDeviceProperty_FileSettingsTitleNameSettings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FileType.html">CrDeviceProperty_FileType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FirmwareUpdateCommandVersion.html">CrDeviceProperty_FirmwareUpdateCommandVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlashCompensation.html">CrDeviceProperty_FlashCompensation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlashMode.html">CrDeviceProperty_FlashMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlickerLessShooting.html">CrDeviceProperty_FlickerLessShooting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlickerLessShootingStatus.html">CrDeviceProperty_FlickerLessShootingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlickerScanEnableStatus.html">CrDeviceProperty_FlickerScanEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FlickerScanStatus.html">CrDeviceProperty_FlickerScanStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocalDistanceInFeet.html">CrDeviceProperty_FocalDistanceInFeet</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocalDistanceInMeter.html">CrDeviceProperty_FocalDistanceInMeter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocalDistanceUnitSetting.html">CrDeviceProperty_FocalDistanceUnitSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusArea.html">CrDeviceProperty_FocusArea</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketExposureLock1stImg.html">CrDeviceProperty_FocusBracketExposureLock1stImg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketFocusRange.html">CrDeviceProperty_FocusBracketFocusRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketIntervalUntilNextShot.html">CrDeviceProperty_FocusBracketIntervalUntilNextShot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketOrder.html">CrDeviceProperty_FocusBracketOrder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketRecordingFolder.html">CrDeviceProperty_FocusBracketRecordingFolder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketShootingStatus.html">CrDeviceProperty_FocusBracketShootingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusBracketShotNumber.html">CrDeviceProperty_FocusBracketShotNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusDrivingStatus.html">CrDeviceProperty_FocusDrivingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusIndication.html">CrDeviceProperty_FocusIndication</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusMagnificationTime.html">CrDeviceProperty_FocusMagnificationTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusMap.html">CrDeviceProperty_FocusMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusMode.html">CrDeviceProperty_FocusMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusModeSetting.html">CrDeviceProperty_FocusModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusModeStatus.html">CrDeviceProperty_FocusModeStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusOperationWithInt16.html">CrDeviceProperty_FocusOperationWithInt16</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusOperationWithInt16EnableStatus.html">CrDeviceProperty_FocusOperationWithInt16EnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusPositionCurrentValue.html">CrDeviceProperty_FocusPositionCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusPositionSetting.html">CrDeviceProperty_FocusPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusSpeedDirectSync.html">CrDeviceProperty_FocusSpeedDirectSync</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusTouchSpotStatus.html">CrDeviceProperty_FocusTouchSpotStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FocusTrackingStatus.html">CrDeviceProperty_FocusTrackingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Focus_Magnifier_Setting.html">CrDeviceProperty_Focus_Magnifier_Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Focus_Operation.html">CrDeviceProperty_Focus_Operation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Focus_Speed_Range.html">CrDeviceProperty_Focus_Speed_Range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FollowFocusPositionCurrentValue.html">CrDeviceProperty_FollowFocusPositionCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FollowFocusPositionSetting.html">CrDeviceProperty_FollowFocusPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ForcedFileNumberResetEnableStatus.html">CrDeviceProperty_ForcedFileNumberResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FullTimeDMF.html">CrDeviceProperty_FullTimeDMF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FunctionOfRemoteTouchOperation.html">CrDeviceProperty_FunctionOfRemoteTouchOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_FunctionOfTouchOperation.html">CrDeviceProperty_FunctionOfTouchOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GainBaseIsoSensitivity.html">CrDeviceProperty_GainBaseIsoSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GainBaseSensitivity.html">CrDeviceProperty_GainBaseSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GainControlSetting.html">CrDeviceProperty_GainControlSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GainUnitSetting.html">CrDeviceProperty_GainUnitSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GaindBCurrentValue.html">CrDeviceProperty_GaindBCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GaindBValue.html">CrDeviceProperty_GaindBValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GammaDisplayAssist.html">CrDeviceProperty_GammaDisplayAssist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GammaDisplayAssistType.html">CrDeviceProperty_GammaDisplayAssistType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GridLineDisplay.html">CrDeviceProperty_GridLineDisplay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GridLineDisplayPlayback.html">CrDeviceProperty_GridLineDisplayPlayback</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_GridLineType.html">CrDeviceProperty_GridLineType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HDMIResolutionStillPlay.html">CrDeviceProperty_HDMIResolutionStillPlay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HLGStillImage.html">CrDeviceProperty_HLGStillImage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HighIsoNR.html">CrDeviceProperty_HighIsoNR</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HighResolutionShutterSpeed.html">CrDeviceProperty_HighResolutionShutterSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HighResolutionShutterSpeedAdjust.html">CrDeviceProperty_HighResolutionShutterSpeedAdjust</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HighResolutionShutterSpeedAdjustInIntegralMultiples.html">CrDeviceProperty_HighResolutionShutterSpeedAdjustInIntegralMultiples</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HighResolutionShutterSpeedSetting.html">CrDeviceProperty_HighResolutionShutterSpeedSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_HomeMenuSetting.html">CrDeviceProperty_HomeMenuSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IPSetupProtocolSetting.html">CrDeviceProperty_IPSetupProtocolSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IRRemoteSetting.html">CrDeviceProperty_IRRemoteSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageID_Num.html">CrDeviceProperty_ImageID_Num</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageID_Num_Setting.html">CrDeviceProperty_ImageID_Num_Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageID_String.html">CrDeviceProperty_ImageID_String</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageSize.html">CrDeviceProperty_ImageSize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageStabilizationFramingStabilizer.html">CrDeviceProperty_ImageStabilizationFramingStabilizer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageStabilizationSteadyShot.html">CrDeviceProperty_ImageStabilizationSteadyShot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageStabilizationSteadyShotAdjust.html">CrDeviceProperty_ImageStabilizationSteadyShotAdjust</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImageStabilizationSteadyShotFocalLength.html">CrDeviceProperty_ImageStabilizationSteadyShotFocalLength</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ImagerScanMode.html">CrDeviceProperty_ImagerScanMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_InitialFocusMagnifier.html">CrDeviceProperty_InitialFocusMagnifier</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_AETrackingSensitivity.html">CrDeviceProperty_IntervalRec_AETrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_NumberOfShots.html">CrDeviceProperty_IntervalRec_NumberOfShots</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_ShootIntervalPriority.html">CrDeviceProperty_IntervalRec_ShootIntervalPriority</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_ShootingInterval.html">CrDeviceProperty_IntervalRec_ShootingInterval</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_ShootingStartTime.html">CrDeviceProperty_IntervalRec_ShootingStartTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IntervalRec_ShutterType.html">CrDeviceProperty_IntervalRec_ShutterType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Interval_Rec_Mode.html">CrDeviceProperty_Interval_Rec_Mode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Interval_Rec_Status.html">CrDeviceProperty_Interval_Rec_Status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IrisCloseSetting.html">CrDeviceProperty_IrisCloseSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IrisDisplayUnit.html">CrDeviceProperty_IrisDisplayUnit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IrisModeSetting.html">CrDeviceProperty_IrisModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoAutoMinShutterSpeedManual.html">CrDeviceProperty_IsoAutoMinShutterSpeedManual</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoAutoMinShutterSpeedMode.html">CrDeviceProperty_IsoAutoMinShutterSpeedMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoAutoMinShutterSpeedPreset.html">CrDeviceProperty_IsoAutoMinShutterSpeedPreset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoAutoRangeLimitMax.html">CrDeviceProperty_IsoAutoRangeLimitMax</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoAutoRangeLimitMin.html">CrDeviceProperty_IsoAutoRangeLimitMin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoCurrentSensitivity.html">CrDeviceProperty_IsoCurrentSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_IsoSensitivity.html">CrDeviceProperty_IsoSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LanguageSetting.html">CrDeviceProperty_LanguageSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensAssignableButton1.html">CrDeviceProperty_LensAssignableButton1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensAssignableButtonIndicator1.html">CrDeviceProperty_LensAssignableButtonIndicator1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensCompensationBreathing.html">CrDeviceProperty_LensCompensationBreathing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensCompensationChromaticAberration.html">CrDeviceProperty_LensCompensationChromaticAberration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensCompensationDistortion.html">CrDeviceProperty_LensCompensationDistortion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensCompensationShading.html">CrDeviceProperty_LensCompensationShading</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensInformationEnableStatus.html">CrDeviceProperty_LensInformationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensModelName.html">CrDeviceProperty_LensModelName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensSerialNumber.html">CrDeviceProperty_LensSerialNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LensVersionNumber.html">CrDeviceProperty_LensVersionNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LiveViewDisplayEffect.html">CrDeviceProperty_LiveViewDisplayEffect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LiveViewImageQualityByNumericalValue.html">CrDeviceProperty_LiveViewImageQualityByNumericalValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LiveViewProtocol.html">CrDeviceProperty_LiveViewProtocol</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LiveViewStatus.html">CrDeviceProperty_LiveViewStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LiveView_Image_Quality.html">CrDeviceProperty_LiveView_Image_Quality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LogShootingMode.html">CrDeviceProperty_LogShootingMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LogShootingModeColorGamut.html">CrDeviceProperty_LogShootingModeColorGamut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_LongExposureNR.html">CrDeviceProperty_LongExposureNR</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ManualInputForNDFilterValue.html">CrDeviceProperty_ManualInputForNDFilterValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MaximumNumberOfBytes.html">CrDeviceProperty_MaximumNumberOfBytes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MaximumSizeOfImageIDString.html">CrDeviceProperty_MaximumSizeOfImageIDString</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1Player.html">CrDeviceProperty_MediaSLOT1Player</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_ContentsInfoListEnableStatus.html">CrDeviceProperty_MediaSLOT1_ContentsInfoListEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_ContentsInfoListRegenerateUpdateTime.html">CrDeviceProperty_MediaSLOT1_ContentsInfoListRegenerateUpdateTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_ContentsInfoListUpdateTime.html">CrDeviceProperty_MediaSLOT1_ContentsInfoListUpdateTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_FileType.html">CrDeviceProperty_MediaSLOT1_FileType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_FormatEnableStatus.html">CrDeviceProperty_MediaSLOT1_FormatEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_ImageQuality.html">CrDeviceProperty_MediaSLOT1_ImageQuality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_ImageSize.html">CrDeviceProperty_MediaSLOT1_ImageSize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_QuickFormatEnableStatus.html">CrDeviceProperty_MediaSLOT1_QuickFormatEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_RAW_FileCompressionType.html">CrDeviceProperty_MediaSLOT1_RAW_FileCompressionType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_RecordingAvailableType.html">CrDeviceProperty_MediaSLOT1_RecordingAvailableType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_RemainingNumber.html">CrDeviceProperty_MediaSLOT1_RemainingNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_RemainingTime.html">CrDeviceProperty_MediaSLOT1_RemainingTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_Status.html">CrDeviceProperty_MediaSLOT1_Status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT1_WritingState.html">CrDeviceProperty_MediaSLOT1_WritingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2Player.html">CrDeviceProperty_MediaSLOT2Player</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_ContentsInfoListEnableStatus.html">CrDeviceProperty_MediaSLOT2_ContentsInfoListEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_ContentsInfoListRegenerateUpdateTime.html">CrDeviceProperty_MediaSLOT2_ContentsInfoListRegenerateUpdateTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_ContentsInfoListUpdateTime.html">CrDeviceProperty_MediaSLOT2_ContentsInfoListUpdateTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_FileType.html">CrDeviceProperty_MediaSLOT2_FileType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_FormatEnableStatus.html">CrDeviceProperty_MediaSLOT2_FormatEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_ImageQuality.html">CrDeviceProperty_MediaSLOT2_ImageQuality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_ImageSize.html">CrDeviceProperty_MediaSLOT2_ImageSize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_QuickFormatEnableStatus.html">CrDeviceProperty_MediaSLOT2_QuickFormatEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_RAW_FileCompressionType.html">CrDeviceProperty_MediaSLOT2_RAW_FileCompressionType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_RecordingAvailableType.html">CrDeviceProperty_MediaSLOT2_RecordingAvailableType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_RemainingNumber.html">CrDeviceProperty_MediaSLOT2_RemainingNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_RemainingTime.html">CrDeviceProperty_MediaSLOT2_RemainingTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_Status.html">CrDeviceProperty_MediaSLOT2_Status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT2_WritingState.html">CrDeviceProperty_MediaSLOT2_WritingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT3_RecordingAvailableType.html">CrDeviceProperty_MediaSLOT3_RecordingAvailableType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT3_RemainingTime.html">CrDeviceProperty_MediaSLOT3_RemainingTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MediaSLOT3_Status.html">CrDeviceProperty_MediaSLOT3_Status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Media_FormatProgressRate.html">CrDeviceProperty_Media_FormatProgressRate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MeteredManualLevel.html">CrDeviceProperty_MeteredManualLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MeteringMode.html">CrDeviceProperty_MeteringMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MicrophoneDirectivity.html">CrDeviceProperty_MicrophoneDirectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ModelName.html">CrDeviceProperty_ModelName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorBrightnessManual.html">CrDeviceProperty_MonitorBrightnessManual</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorBrightnessType.html">CrDeviceProperty_MonitorBrightnessType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorLUTSetting.html">CrDeviceProperty_MonitorLUTSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorLUTSetting1.html">CrDeviceProperty_MonitorLUTSetting1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorLUTSetting2.html">CrDeviceProperty_MonitorLUTSetting2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorLUTSetting3.html">CrDeviceProperty_MonitorLUTSetting3</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitorLUTSettingOutputDestAssign.html">CrDeviceProperty_MonitorLUTSettingOutputDestAssign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringAvailableFormat.html">CrDeviceProperty_MonitoringAvailableFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringDeliveringStatus.html">CrDeviceProperty_MonitoringDeliveringStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringDeliveryTypeSupportInfo.html">CrDeviceProperty_MonitoringDeliveryTypeSupportInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringFormatSupportInformation.html">CrDeviceProperty_MonitoringFormatSupportInformation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringIsDelivering.html">CrDeviceProperty_MonitoringIsDelivering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputDisplayHDMI.html">CrDeviceProperty_MonitoringOutputDisplayHDMI</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputDisplaySDI.html">CrDeviceProperty_MonitoringOutputDisplaySDI</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputDisplaySetting1.html">CrDeviceProperty_MonitoringOutputDisplaySetting1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputDisplaySetting2.html">CrDeviceProperty_MonitoringOutputDisplaySetting2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputDisplaySettingDestAssign.html">CrDeviceProperty_MonitoringOutputDisplaySettingDestAssign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringOutputFormat.html">CrDeviceProperty_MonitoringOutputFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringSettingVersion.html">CrDeviceProperty_MonitoringSettingVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MonitoringTransportProtocol.html">CrDeviceProperty_MonitoringTransportProtocol</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieForwardButton.html">CrDeviceProperty_MovieForwardButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieNextButton.html">CrDeviceProperty_MovieNextButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePlayButton.html">CrDeviceProperty_MoviePlayButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePlayPauseButton.html">CrDeviceProperty_MoviePlayPauseButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePlayStopButton.html">CrDeviceProperty_MoviePlayStopButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePlayingSpeed.html">CrDeviceProperty_MoviePlayingSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePlayingState.html">CrDeviceProperty_MoviePlayingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MoviePrevButton.html">CrDeviceProperty_MoviePrevButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieQualityFullAutoMode.html">CrDeviceProperty_MovieQualityFullAutoMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieRecButtonToggleEnableStatus.html">CrDeviceProperty_MovieRecButtonToggleEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieRecReviewButton.html">CrDeviceProperty_MovieRecReviewButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieRecReviewPlayingState.html">CrDeviceProperty_MovieRecReviewPlayingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieRewindButton.html">CrDeviceProperty_MovieRewindButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieShootingMode.html">CrDeviceProperty_MovieShootingMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieShootingModeColorGamut.html">CrDeviceProperty_MovieShootingModeColorGamut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_MovieShootingModeTargetDisplay.html">CrDeviceProperty_MovieShootingModeTargetDisplay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_FTP_AutoTransferTarget.html">CrDeviceProperty_Movie_FTP_AutoTransferTarget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_FTP_TransferTarget.html">CrDeviceProperty_Movie_FTP_TransferTarget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_File_Format.html">CrDeviceProperty_Movie_File_Format</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutput4KSetting.html">CrDeviceProperty_Movie_HDMIOutput4KSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputAudioCH.html">CrDeviceProperty_Movie_HDMIOutputAudioCH</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputColorGamutForRAWOut.html">CrDeviceProperty_Movie_HDMIOutputColorGamutForRAWOut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputRAW.html">CrDeviceProperty_Movie_HDMIOutputRAW</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputRawSetting.html">CrDeviceProperty_Movie_HDMIOutputRawSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputRecControl.html">CrDeviceProperty_Movie_HDMIOutputRecControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputRecMedia.html">CrDeviceProperty_Movie_HDMIOutputRecMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputResolution.html">CrDeviceProperty_Movie_HDMIOutputResolution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_HDMIOutputTimeCode.html">CrDeviceProperty_Movie_HDMIOutputTimeCode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_ImageStabilizationLevel.html">CrDeviceProperty_Movie_ImageStabilizationLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_ImageStabilizationSteadyShot.html">CrDeviceProperty_Movie_ImageStabilizationSteadyShot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRecFrames.html">CrDeviceProperty_Movie_IntervalRecFrames</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRec_CountDownIntervalTime.html">CrDeviceProperty_Movie_IntervalRec_CountDownIntervalTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRec_FrameRateSetting.html">CrDeviceProperty_Movie_IntervalRec_FrameRateSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRec_IntervalTime.html">CrDeviceProperty_Movie_IntervalRec_IntervalTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRec_RecordingDuration.html">CrDeviceProperty_Movie_IntervalRec_RecordingDuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_IntervalRec_RecordingSetting.html">CrDeviceProperty_Movie_IntervalRec_RecordingSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_ProxyFileFormat.html">CrDeviceProperty_Movie_ProxyFileFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_RecordingFileNumber.html">CrDeviceProperty_Movie_RecordingFileNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_RecordingFrameRateRTSPSetting.html">CrDeviceProperty_Movie_RecordingFrameRateRTSPSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_RecordingMedia.html">CrDeviceProperty_Movie_RecordingMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_RecordingResolutionForRAW.html">CrDeviceProperty_Movie_RecordingResolutionForRAW</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_RecordingResolutionForRTSP.html">CrDeviceProperty_Movie_RecordingResolutionForRTSP</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_Recording_FrameRateProxySetting.html">CrDeviceProperty_Movie_Recording_FrameRateProxySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_Recording_FrameRateSetting.html">CrDeviceProperty_Movie_Recording_FrameRateSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_Recording_ResolutionForMain.html">CrDeviceProperty_Movie_Recording_ResolutionForMain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_Recording_ResolutionForProxy.html">CrDeviceProperty_Movie_Recording_ResolutionForProxy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Movie_Recording_Setting.html">CrDeviceProperty_Movie_Recording_Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilter.html">CrDeviceProperty_NDFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterMode.html">CrDeviceProperty_NDFilterMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterModeSetting.html">CrDeviceProperty_NDFilterModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterOpticalDensityValue.html">CrDeviceProperty_NDFilterOpticalDensityValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterPositionSetting.html">CrDeviceProperty_NDFilterPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterPreset1Value.html">CrDeviceProperty_NDFilterPreset1Value</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterPreset2Value.html">CrDeviceProperty_NDFilterPreset2Value</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterPreset3Value.html">CrDeviceProperty_NDFilterPreset3Value</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterPresetSelect.html">CrDeviceProperty_NDFilterPresetSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterSwitchingSetting.html">CrDeviceProperty_NDFilterSwitchingSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterUnitSetting.html">CrDeviceProperty_NDFilterUnitSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NDFilterValue.html">CrDeviceProperty_NDFilterValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_NearFar.html">CrDeviceProperty_NearFar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_OSDImageMode.html">CrDeviceProperty_OSDImageMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookAutoKnee.html">CrDeviceProperty_PaintLookAutoKnee</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookBBlack.html">CrDeviceProperty_PaintLookBBlack</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookDetailLevel.html">CrDeviceProperty_PaintLookDetailLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookDetailSetting.html">CrDeviceProperty_PaintLookDetailSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookKneePoint.html">CrDeviceProperty_PaintLookKneePoint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookKneeSetting.html">CrDeviceProperty_PaintLookKneeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookKneeSlope.html">CrDeviceProperty_PaintLookKneeSlope</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMasterBlack.html">CrDeviceProperty_PaintLookMasterBlack</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMultiMatrixAreaIndication.html">CrDeviceProperty_PaintLookMultiMatrixAreaIndication</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMultiMatrixAxis.html">CrDeviceProperty_PaintLookMultiMatrixAxis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMultiMatrixHue.html">CrDeviceProperty_PaintLookMultiMatrixHue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMultiMatrixSaturation.html">CrDeviceProperty_PaintLookMultiMatrixSaturation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookMultiMatrixSetting.html">CrDeviceProperty_PaintLookMultiMatrixSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookRBlack.html">CrDeviceProperty_PaintLookRBlack</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixBG.html">CrDeviceProperty_PaintLookUserMatrixBG</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixBR.html">CrDeviceProperty_PaintLookUserMatrixBR</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixGB.html">CrDeviceProperty_PaintLookUserMatrixGB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixGR.html">CrDeviceProperty_PaintLookUserMatrixGR</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixLevel.html">CrDeviceProperty_PaintLookUserMatrixLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixPhase.html">CrDeviceProperty_PaintLookUserMatrixPhase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixRB.html">CrDeviceProperty_PaintLookUserMatrixRB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixRG.html">CrDeviceProperty_PaintLookUserMatrixRG</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PaintLookUserMatrixSetting.html">CrDeviceProperty_PaintLookUserMatrixSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanLimitMode.html">CrDeviceProperty_PanLimitMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanLimitRangeMaximum.html">CrDeviceProperty_PanLimitRangeMaximum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanLimitRangeMinimum.html">CrDeviceProperty_PanLimitRangeMinimum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanPositionCurrentValue.html">CrDeviceProperty_PanPositionCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanPositionStatus.html">CrDeviceProperty_PanPositionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PanTiltAccelerationRampCurve.html">CrDeviceProperty_PanTiltAccelerationRampCurve</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureCacheRecSetting.html">CrDeviceProperty_PictureCacheRecSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureCacheRecSizeAndTime.html">CrDeviceProperty_PictureCacheRecSizeAndTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureEffect.html">CrDeviceProperty_PictureEffect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile.html">CrDeviceProperty_PictureProfile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfileResetEnableStatus.html">CrDeviceProperty_PictureProfileResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_BlackGammaLevel.html">CrDeviceProperty_PictureProfile_BlackGammaLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_BlackGammaRange.html">CrDeviceProperty_PictureProfile_BlackGammaRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_BlackLevel.html">CrDeviceProperty_PictureProfile_BlackLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthBlue.html">CrDeviceProperty_PictureProfile_ColorDepthBlue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthCyan.html">CrDeviceProperty_PictureProfile_ColorDepthCyan</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthGreen.html">CrDeviceProperty_PictureProfile_ColorDepthGreen</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthMagenta.html">CrDeviceProperty_PictureProfile_ColorDepthMagenta</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthRed.html">CrDeviceProperty_PictureProfile_ColorDepthRed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorDepthYellow.html">CrDeviceProperty_PictureProfile_ColorDepthYellow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorMode.html">CrDeviceProperty_PictureProfile_ColorMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_ColorPhase.html">CrDeviceProperty_PictureProfile_ColorPhase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_Copy.html">CrDeviceProperty_PictureProfile_Copy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustBWBalance.html">CrDeviceProperty_PictureProfile_DetailAdjustBWBalance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustCrispening.html">CrDeviceProperty_PictureProfile_DetailAdjustCrispening</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustHiLightDetail.html">CrDeviceProperty_PictureProfile_DetailAdjustHiLightDetail</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustLimit.html">CrDeviceProperty_PictureProfile_DetailAdjustLimit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustMode.html">CrDeviceProperty_PictureProfile_DetailAdjustMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailAdjustVHBalance.html">CrDeviceProperty_PictureProfile_DetailAdjustVHBalance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_DetailLevel.html">CrDeviceProperty_PictureProfile_DetailLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_Gamma.html">CrDeviceProperty_PictureProfile_Gamma</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_KneeAutoSet_MaxPoint.html">CrDeviceProperty_PictureProfile_KneeAutoSet_MaxPoint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_KneeAutoSet_Sensitivity.html">CrDeviceProperty_PictureProfile_KneeAutoSet_Sensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_KneeManualSet_Point.html">CrDeviceProperty_PictureProfile_KneeManualSet_Point</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_KneeManualSet_Slope.html">CrDeviceProperty_PictureProfile_KneeManualSet_Slope</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_KneeMode.html">CrDeviceProperty_PictureProfile_KneeMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PictureProfile_Saturation.html">CrDeviceProperty_PictureProfile_Saturation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PixelMappingEnableStatus.html">CrDeviceProperty_PixelMappingEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaySetOfMultiMedia.html">CrDeviceProperty_PlaySetOfMultiMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsGammaType.html">CrDeviceProperty_PlaybackContentsGammaType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsName.html">CrDeviceProperty_PlaybackContentsName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsNumber.html">CrDeviceProperty_PlaybackContentsNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsRecordingDateTime.html">CrDeviceProperty_PlaybackContentsRecordingDateTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsRecordingFileFormat.html">CrDeviceProperty_PlaybackContentsRecordingFileFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsRecordingFrameRate.html">CrDeviceProperty_PlaybackContentsRecordingFrameRate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsRecordingResolution.html">CrDeviceProperty_PlaybackContentsRecordingResolution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackContentsTotalNumber.html">CrDeviceProperty_PlaybackContentsTotalNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackMedia.html">CrDeviceProperty_PlaybackMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackViewMode.html">CrDeviceProperty_PlaybackViewMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PlaybackVolumeSettings.html">CrDeviceProperty_PlaybackVolumeSettings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PostViewTransferResourceStatus.html">CrDeviceProperty_PostViewTransferResourceStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PowerSource.html">CrDeviceProperty_PowerSource</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PreAF.html">CrDeviceProperty_PreAF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PresetPTZFSlotNumber.html">CrDeviceProperty_PresetPTZFSlotNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PriorityKeySettings.html">CrDeviceProperty_PriorityKeySettings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PrioritySetInAF_C.html">CrDeviceProperty_PrioritySetInAF_C</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PrioritySetInAF_S.html">CrDeviceProperty_PrioritySetInAF_S</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PrioritySetInAWB.html">CrDeviceProperty_PrioritySetInAWB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ProductShowcaseSet.html">CrDeviceProperty_ProductShowcaseSet</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ProgramShiftStatus.html">CrDeviceProperty_ProgramShiftStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ProtectImageInFTPTransfer.html">CrDeviceProperty_ProtectImageInFTPTransfer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ProxyRecordingSetting.html">CrDeviceProperty_ProxyRecordingSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PushAFModeSetting.html">CrDeviceProperty_PushAFModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PushAGC.html">CrDeviceProperty_PushAGC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PushAutoFocus.html">CrDeviceProperty_PushAutoFocus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PushAutoIris.html">CrDeviceProperty_PushAutoIris</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_PushAutoNDFilter.html">CrDeviceProperty_PushAutoNDFilter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RAW_FileCompressionType.html">CrDeviceProperty_RAW_FileCompressionType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RAW_J_PC_Save_Image.html">CrDeviceProperty_RAW_J_PC_Save_Image</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecognitionTarget.html">CrDeviceProperty_RecognitionTarget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordablePowerSources.html">CrDeviceProperty_RecordablePowerSources</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderClipName.html">CrDeviceProperty_RecorderClipName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderControlMainSetting.html">CrDeviceProperty_RecorderControlMainSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderControlProxySetting.html">CrDeviceProperty_RecorderControlProxySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderExtRawStatus.html">CrDeviceProperty_RecorderExtRawStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderMainStatus.html">CrDeviceProperty_RecorderMainStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderProxyStatus.html">CrDeviceProperty_RecorderProxyStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderSaveDestination.html">CrDeviceProperty_RecorderSaveDestination</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderStartMain.html">CrDeviceProperty_RecorderStartMain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecorderStartProxy.html">CrDeviceProperty_RecorderStartProxy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingFileNumber.html">CrDeviceProperty_RecordingFileNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingFolderFormat.html">CrDeviceProperty_RecordingFolderFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingMedia.html">CrDeviceProperty_RecordingMedia</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingSelfTimer.html">CrDeviceProperty_RecordingSelfTimer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingSelfTimerContinuous.html">CrDeviceProperty_RecordingSelfTimerContinuous</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingSelfTimerCountTime.html">CrDeviceProperty_RecordingSelfTimerCountTime</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingSelfTimerStatus.html">CrDeviceProperty_RecordingSelfTimerStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingSettingFileName.html">CrDeviceProperty_RecordingSettingFileName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RecordingState.html">CrDeviceProperty_RecordingState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RedEyeReduction.html">CrDeviceProperty_RedEyeReduction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ReleaseWithoutCard.html">CrDeviceProperty_ReleaseWithoutCard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ReleaseWithoutLens.html">CrDeviceProperty_ReleaseWithoutLens</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Remocon_Zoom_Speed_Type.html">CrDeviceProperty_Remocon_Zoom_Speed_Type</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RemoteKeySLOTSelectButton.html">CrDeviceProperty_RemoteKeySLOTSelectButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RemoteKeyThumbnailButton.html">CrDeviceProperty_RemoteKeyThumbnailButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RemoteSaveImageSize.html">CrDeviceProperty_RemoteSaveImageSize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RemoteTouchOperation.html">CrDeviceProperty_RemoteTouchOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RemoteTouchOperationEnableStatus.html">CrDeviceProperty_RemoteTouchOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_RightLeftEyeSelect.html">CrDeviceProperty_RightLeftEyeSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_S1.html">CrDeviceProperty_S1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_S2.html">CrDeviceProperty_S2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SQFrameRate.html">CrDeviceProperty_SQFrameRate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SQModeSetting.html">CrDeviceProperty_SQModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SQRecordingFrameRateSetting.html">CrDeviceProperty_SQRecordingFrameRateSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SQRecordingSetting.html">CrDeviceProperty_SQRecordingSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SceneFileCommandVersion.html">CrDeviceProperty_SceneFileCommandVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SceneFileDownloadOperationEnableStatus.html">CrDeviceProperty_SceneFileDownloadOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SceneFileIndex.html">CrDeviceProperty_SceneFileIndex</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SceneFileIndexesAvailableForDownload.html">CrDeviceProperty_SceneFileIndexesAvailableForDownload</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SceneFileUploadOperationEnableStatus.html">CrDeviceProperty_SceneFileUploadOperationEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SdkControlMode.html">CrDeviceProperty_SdkControlMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SecondBatteryLevel.html">CrDeviceProperty_SecondBatteryLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SecondBatteryRemain.html">CrDeviceProperty_SecondBatteryRemain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectFTPServer.html">CrDeviceProperty_SelectFTPServer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectFTPServerID.html">CrDeviceProperty_SelectFTPServerID</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectFinder.html">CrDeviceProperty_SelectFinder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectIPTCMetadata.html">CrDeviceProperty_SelectIPTCMetadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectUserBaseLookToEdit.html">CrDeviceProperty_SelectUserBaseLookToEdit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SelectUserBaseLookToSetInPPLUT.html">CrDeviceProperty_SelectUserBaseLookToSetInPPLUT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SensorCleaningEnableStatus.html">CrDeviceProperty_SensorCleaningEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SetCopyright.html">CrDeviceProperty_SetCopyright</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SetPhotographer.html">CrDeviceProperty_SetPhotographer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SetPresetPTZFBinaryVersion.html">CrDeviceProperty_SetPresetPTZFBinaryVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShootingEnableSettingLicense.html">CrDeviceProperty_ShootingEnableSettingLicense</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShootingSelfTimerStatus.html">CrDeviceProperty_ShootingSelfTimerStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShootingTimingPreNotificationMode.html">CrDeviceProperty_ShootingTimingPreNotificationMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterAngle.html">CrDeviceProperty_ShutterAngle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterECSFrequency.html">CrDeviceProperty_ShutterECSFrequency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterECSNumber.html">CrDeviceProperty_ShutterECSNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterECSNumberStep.html">CrDeviceProperty_ShutterECSNumberStep</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterECSSetting.html">CrDeviceProperty_ShutterECSSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterMode.html">CrDeviceProperty_ShutterMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterModeSetting.html">CrDeviceProperty_ShutterModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterModeStatus.html">CrDeviceProperty_ShutterModeStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterReleaseTimeLagControl.html">CrDeviceProperty_ShutterReleaseTimeLagControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSelectMode.html">CrDeviceProperty_ShutterSelectMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSetting.html">CrDeviceProperty_ShutterSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSlow.html">CrDeviceProperty_ShutterSlow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSlowFrames.html">CrDeviceProperty_ShutterSlowFrames</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSpeed.html">CrDeviceProperty_ShutterSpeed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSpeedCurrentValue.html">CrDeviceProperty_ShutterSpeedCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterSpeedValue.html">CrDeviceProperty_ShutterSpeedValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ShutterType.html">CrDeviceProperty_ShutterType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SilentMode.html">CrDeviceProperty_SilentMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SilentModeApertureDriveInAF.html">CrDeviceProperty_SilentModeApertureDriveInAF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SilentModeAutoPixelMapping.html">CrDeviceProperty_SilentModeAutoPixelMapping</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SilentModeShutterWhenPowerOff.html">CrDeviceProperty_SilentModeShutterWhenPowerOff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SimulRecSetting.html">CrDeviceProperty_SimulRecSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SimulRecSettingMovieRecButton.html">CrDeviceProperty_SimulRecSettingMovieRecButton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SnapshotInfo.html">CrDeviceProperty_SnapshotInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SoftSkinEffect.html">CrDeviceProperty_SoftSkinEffect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SoftwareVersion.html">CrDeviceProperty_SoftwareVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StillImageQuality.html">CrDeviceProperty_StillImageQuality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StillImageStoreDestination.html">CrDeviceProperty_StillImageStoreDestination</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Still_Image_Trans_Size.html">CrDeviceProperty_Still_Image_Trans_Size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamButtonEnableStatus.html">CrDeviceProperty_StreamButtonEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamCipherType.html">CrDeviceProperty_StreamCipherType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamDisplayName.html">CrDeviceProperty_StreamDisplayName</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamLatency.html">CrDeviceProperty_StreamLatency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamModeSetting.html">CrDeviceProperty_StreamModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamSettingListOperationStatus.html">CrDeviceProperty_StreamSettingListOperationStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamStatus.html">CrDeviceProperty_StreamStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_StreamTTL.html">CrDeviceProperty_StreamTTL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAF.html">CrDeviceProperty_SubjectRecognitionAF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalBirdDetectionParts.html">CrDeviceProperty_SubjectRecognitionAnimalBirdDetectionParts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalBirdPriority.html">CrDeviceProperty_SubjectRecognitionAnimalBirdPriority</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalDetectionParts.html">CrDeviceProperty_SubjectRecognitionAnimalDetectionParts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalDetectionSensitivity.html">CrDeviceProperty_SubjectRecognitionAnimalDetectionSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalTrackingSensitivity.html">CrDeviceProperty_SubjectRecognitionAnimalTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionAnimalTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionAnimalTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionBirdDetectionParts.html">CrDeviceProperty_SubjectRecognitionBirdDetectionParts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionBirdDetectionSensitivity.html">CrDeviceProperty_SubjectRecognitionBirdDetectionSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionBirdTrackingSensitivity.html">CrDeviceProperty_SubjectRecognitionBirdTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionBirdTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionBirdTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionCarTrainDetectionSensitivity.html">CrDeviceProperty_SubjectRecognitionCarTrainDetectionSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionCarTrainTrackingSensitivity.html">CrDeviceProperty_SubjectRecognitionCarTrainTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionCarTrainTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionCarTrainTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionInAF.html">CrDeviceProperty_SubjectRecognitionInAF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionInsectDetectionSensitivity.html">CrDeviceProperty_SubjectRecognitionInsectDetectionSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionInsectTrackingSensitivity.html">CrDeviceProperty_SubjectRecognitionInsectTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionInsectTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionInsectTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionPersonTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionPersonTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionPlaneDetectionSensitivity.html">CrDeviceProperty_SubjectRecognitionPlaneDetectionSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionPlaneTrackingSensitivity.html">CrDeviceProperty_SubjectRecognitionPlaneTrackingSensitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionPlaneTrackingSubjectShiftRange.html">CrDeviceProperty_SubjectRecognitionPlaneTrackingSubjectShiftRange</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SubjectRecognitionPriorityOnRegisteredFace.html">CrDeviceProperty_SubjectRecognitionPriorityOnRegisteredFace</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SynchroterminalForcedOutput.html">CrDeviceProperty_SynchroterminalForcedOutput</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_SystemErrorCautionStatus.html">CrDeviceProperty_SystemErrorCautionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TCUBDisplaySetting.html">CrDeviceProperty_TCUBDisplaySetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TNumber.html">CrDeviceProperty_TNumber</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TallyLampControlGreen.html">CrDeviceProperty_TallyLampControlGreen</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TallyLampControlRed.html">CrDeviceProperty_TallyLampControlRed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TallyLampControlYellow.html">CrDeviceProperty_TallyLampControlYellow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TargetStreamingDestinationSelect.html">CrDeviceProperty_TargetStreamingDestinationSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TeleWideLeverValueCapability.html">CrDeviceProperty_TeleWideLeverValueCapability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TiltLimitMode.html">CrDeviceProperty_TiltLimitMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TiltLimitRangeMaximum.html">CrDeviceProperty_TiltLimitRangeMaximum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TiltLimitRangeMinimum.html">CrDeviceProperty_TiltLimitRangeMinimum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TiltPositionCurrentValue.html">CrDeviceProperty_TiltPositionCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TiltPositionStatus.html">CrDeviceProperty_TiltPositionStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeCodeFormat.html">CrDeviceProperty_TimeCodeFormat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeCodeMake.html">CrDeviceProperty_TimeCodeMake</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeCodePreset.html">CrDeviceProperty_TimeCodePreset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeCodePresetResetEnableStatus.html">CrDeviceProperty_TimeCodePresetResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeCodeRun.html">CrDeviceProperty_TimeCodeRun</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeShiftPreShootingTimeSetting.html">CrDeviceProperty_TimeShiftPreShootingTimeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeShiftShooting.html">CrDeviceProperty_TimeShiftShooting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeShiftShootingStatus.html">CrDeviceProperty_TimeShiftShootingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TimeShiftTriggerSetting.html">CrDeviceProperty_TimeShiftTriggerSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TopOfTheGroupShootingMarkSetting.html">CrDeviceProperty_TopOfTheGroupShootingMarkSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TotalBatteryLevel.html">CrDeviceProperty_TotalBatteryLevel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TotalBatteryRemain.html">CrDeviceProperty_TotalBatteryRemain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TouchFunctionInMF.html">CrDeviceProperty_TouchFunctionInMF</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TouchOperation.html">CrDeviceProperty_TouchOperation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_TrackingOnAndAFOnEnableStatus.html">CrDeviceProperty_TrackingOnAndAFOnEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_USBPowerSupply.html">CrDeviceProperty_USBPowerSupply</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UpdateBodyStatus.html">CrDeviceProperty_UpdateBodyStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UploadDatasetVersion.html">CrDeviceProperty_UploadDatasetVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBaseLookAELevelOffset.html">CrDeviceProperty_UserBaseLookAELevelOffset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBaseLookInput.html">CrDeviceProperty_UserBaseLookInput</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBaseLookOutput.html">CrDeviceProperty_UserBaseLookOutput</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBitPreset.html">CrDeviceProperty_UserBitPreset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBitPresetResetEnableStatus.html">CrDeviceProperty_UserBitPresetResetEnableStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_UserBitTimeRec.html">CrDeviceProperty_UserBitTimeRec</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ValidRecordingVideoFormat.html">CrDeviceProperty_ValidRecordingVideoFormat</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="dp_ValidRecordingVideoFormat.html#crvalidrecordingvideoformat-resolution">CrValidRecordingVideoFormat_Resolution</a></li>
+<li class="toctree-l4"><a class="reference internal" href="dp_ValidRecordingVideoFormat.html#crvalidrecordingvideoformat-bitrate">CrValidRecordingVideoFormat_Bitrate</a></li>
+<li class="toctree-l4"><a class="reference internal" href="dp_ValidRecordingVideoFormat.html#crvalidrecordingvideoformat-scanlinetype">CrValidRecordingVideoFormat_ScanLineType</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoRecordingFormatBitrateSetting.html">CrDeviceProperty_VideoRecordingFormatBitrateSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoRecordingFormatQuality.html">CrDeviceProperty_VideoRecordingFormatQuality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamAdaptiveRateControl.html">CrDeviceProperty_VideoStreamAdaptiveRateControl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamBitRateCompressionMode.html">CrDeviceProperty_VideoStreamBitRateCompressionMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamBitRateVBRMode.html">CrDeviceProperty_VideoStreamBitRateVBRMode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamCodec.html">CrDeviceProperty_VideoStreamCodec</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamMaxBitRate.html">CrDeviceProperty_VideoStreamMaxBitRate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamMovieRecPermission.html">CrDeviceProperty_VideoStreamMovieRecPermission</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamResolution.html">CrDeviceProperty_VideoStreamResolution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamResolutionMethod.html">CrDeviceProperty_VideoStreamResolutionMethod</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamSelect.html">CrDeviceProperty_VideoStreamSelect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_VideoStreamSettingVersion.html">CrDeviceProperty_VideoStreamSettingVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WakeOnLAN.html">CrDeviceProperty_WakeOnLAN</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalance.html">CrDeviceProperty_WhiteBalance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceBGain.html">CrDeviceProperty_WhiteBalanceBGain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceModeSetting.html">CrDeviceProperty_WhiteBalanceModeSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceOffsetColorTemp.html">CrDeviceProperty_WhiteBalanceOffsetColorTemp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceOffsetColorTempATW.html">CrDeviceProperty_WhiteBalanceOffsetColorTempATW</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceOffsetSetting.html">CrDeviceProperty_WhiteBalanceOffsetSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceOffsetTintATW.html">CrDeviceProperty_WhiteBalanceOffsetTintATW</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalancePresetColorTemperature.html">CrDeviceProperty_WhiteBalancePresetColorTemperature</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceRGain.html">CrDeviceProperty_WhiteBalanceRGain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceSwitch.html">CrDeviceProperty_WhiteBalanceSwitch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceTint.html">CrDeviceProperty_WhiteBalanceTint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WhiteBalanceTintStep.html">CrDeviceProperty_WhiteBalanceTintStep</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WindNoiseReduct.html">CrDeviceProperty_WindNoiseReduct</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WirelessFlash.html">CrDeviceProperty_WirelessFlash</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_WriteCopyrightInfo.html">CrDeviceProperty_WriteCopyrightInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomAndFocusPosition_Load.html">CrDeviceProperty_ZoomAndFocusPosition_Load</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomAndFocusPosition_Save.html">CrDeviceProperty_ZoomAndFocusPosition_Save</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomAndFocusPresetDataVersion.html">CrDeviceProperty_ZoomAndFocusPresetDataVersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomAndFocusPresetZoomOnly_Set.html">CrDeviceProperty_ZoomAndFocusPresetZoomOnly_Set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomDistance.html">CrDeviceProperty_ZoomDistance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomDistanceUnitSetting.html">CrDeviceProperty_ZoomDistanceUnitSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomDrivingStatus.html">CrDeviceProperty_ZoomDrivingStatus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomOperationWithInt16.html">CrDeviceProperty_ZoomOperationWithInt16</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomPositionCurrentValue.html">CrDeviceProperty_ZoomPositionCurrentValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_ZoomPositionSetting.html">CrDeviceProperty_ZoomPositionSetting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Bar_Information.html">CrDeviceProperty_Zoom_Bar_Information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Operation.html">CrDeviceProperty_Zoom_Operation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Operation_Status.html">CrDeviceProperty_Zoom_Operation_Status</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Scale.html">CrDeviceProperty_Zoom_Scale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Setting.html">CrDeviceProperty_Zoom_Setting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Speed_Range.html">CrDeviceProperty_Zoom_Speed_Range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dp_Zoom_Type_Status.html">CrDeviceProperty_Zoom_Type_Status</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../callback_interface/callback_interface.html">Callback Interface</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../callback_interface/callback_interface.html#i-device-callback">IDeviceCallback</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../callback_interface/callback_interface.html#icrcameraobjectinfo">ICrCameraObjectInfo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../callback_interface/callback_interface.html#icrenumcameraobjectinfo">ICrEnumCameraObjectInfo</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../status_code_error/status_code_error.html">Error &amp; Event Code</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../status_code_error/status_code_error.html#error-code">Error Code</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/ErrorCode.html">Error Code</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#no-error">No Error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#uncategorized">Uncategorized</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#file-related">File related</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#connection-related">Connection related</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#memory-related">Memory related</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#api-related">API related</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#polling">Polling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#adaptor-related">Adaptor related</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#device">Device</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#content-transfer">Content transfer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#remotetransfer">RemoteTransfer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#monitoring">Monitoring</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/ErrorCode.html#movie-playback">Movie Playback</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../status_code_error/status_code_error.html#event-list">Event List</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnWarning_api.html">OnWarning event - callback for API/command/DP</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crcommandid-cancelcontentstransfer-callback"><span class="xref std std-ref">CrCommandId_CancelContentsTransfer</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crcommandid-mediaformat-crcommandid-mediaquickformat-crcommandid-cancelmediaformat-callback"><span class="xref std std-ref">CrCommandId_MediaFormat</span>, <span class="xref std std-ref">CrCommandId_MediaQuickFormat</span>, <span class="xref std std-ref">CrCommandId_CancelMediaFormat</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crdeviceproperty-customwb-capture-callback"><span class="xref std std-ref">CrDeviceProperty_CustomWB_Capture</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crdeviceproperty-datetime-settings-callback"><span class="xref std std-ref">CrDeviceProperty_DateTime_Settings</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crdeviceproperty-liveviewprotocol-callback"><span class="xref std std-ref">CrDeviceProperty_LiveViewProtocol</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#crdeviceproperty-zoomandfocusposition-load-callback"><span class="xref std std-ref">CrDeviceProperty_ZoomAndFocusPosition_Load</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#controlftpjoblist-callback"><span class="xref std std-ref">ControlFTPJobList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#controlmonitoring-callback"><span class="xref std std-ref">ControlMonitoring</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#controlmovieplayback-callback"><span class="xref std std-ref">ControlMoviePlayback</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#downloadsettingfile-ftptransfer-callback"><span class="xref std std-ref">DownloadSettingFile</span> (FTPTransfer) callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#downloadsettingfile-setup-callback"><span class="xref std std-ref">DownloadSettingFile</span> (Setup) callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#importlutfile-callback"><span class="xref std std-ref">ImportLUTFile</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestdisplaystringlist-callback"><span class="xref std std-ref">RequestDisplayStringList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestftpjoblist-callback"><span class="xref std std-ref">RequestFTPJobList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestftpserversettinglist-callback"><span class="xref std std-ref">RequestFTPServerSettingList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestlensinformation-callback"><span class="xref std std-ref">RequestLensInformation</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestmovieplaybackstatus-callback"><span class="xref std std-ref">RequestMoviePlaybackStatus</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#requestzoomandfocuspreset-callback"><span class="xref std std-ref">RequestZoomAndFocusPreset</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#setdevicesetting-setting-key-enablepostview-callback"><span class="xref std std-ref">SetDeviceSetting</span> (Setting_Key_EnablePostView) callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#setftpserversetting-callback"><span class="xref std std-ref">SetFTPServerSetting</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#uploadsettingfile-ftptransfer-callback"><span class="xref std std-ref">UploadSettingFile</span> (FTPTransfer) callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_api.html#uploadsettingfile-setup-callback"><span class="xref std std-ref">UploadSettingFile</span> (Setup) callback</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html">OnWarning event - event from camera</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-capturedevent">SDIE_CapturedEvent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-cautiondisplayevent">SDIE_CautionDisplayEvent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-contentstransferevent">SDIE_ContentsTransferEvent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-displaylistchangedevent">SDIE_DisplayListChangedEvent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-focuspositionresult">SDIE_FocusPositionResult</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-lensinformationchanged">SDIE_LensInformationChanged</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-mediaprofilechanged">SDIE_MediaProfileChanged</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-movierecoperationresults">SDIE_MovieRecOperationResults</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_camera_event.html#sdie-zoompositionresult">SDIE_ZoomPositionResult</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnWarning_other.html">OnWarning event - other</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_other.html#getosdimage-getliveviewimage-callback"><span class="xref std std-ref">GetOSDImage</span>, <span class="xref std std-ref">GetLiveViewImage</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_other.html#ptpip-network-event">PTPIP network event</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_other.html#connection-event">Connection event</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarning_other.html#file-operation-event">File operation event</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnNotifyContentsTransfer.html">OnNotifyContentsTransfer</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyContentsTransfer.html#pullcontentsfile-callback"><span class="xref std std-ref">PullContentsFile</span> callback</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnNotifyFTPTransferResult.html">OnNotifyFTPTransferResult</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyFTPTransferResult.html#requestftptransferresult-callback"><span class="xref std std-ref">RequestFTPTransferResult</span> callback</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html">OnNotifyRemoteFirmwareUpdateResult</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html#precheckfirmwareupdate-callback"><span class="xref std std-ref">PrecheckFirmwareUpdate</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html#uploadpartialfile-cancelfirmwareupload-callback"><span class="xref std std-ref">UploadPartialFile</span>, <span class="xref std std-ref">CancelFirmwareUpload</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html#requestfirmwareupdaterinfo-callback"><span class="xref std std-ref">RequestFirmwareUpdaterInfo</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html#startfirmwareupdate-callback"><span class="xref std std-ref">StartFirmwareUpdate</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteFirmwareUpdateResult.html#sdie-firmwareupdateevent">SDIE_FirmwareUpdateEvent</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnNotifyRemoteTransferContentsListChanged.html">OnNotifyRemoteTransferContentsListChanged</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteTransferContentsListChanged.html#contentinfolist-change-event">ContentInfoList Change event</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnNotifyRemoteTransferResult.html">OnNotifyRemoteTransferResult</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteTransferResult.html#getremotetransfercontentsdata-getremotetransfercontentsdatafile-getremotetransfercontentscompresseddata-getremotetransfercontentscompresseddatafile-callback"><span class="xref std std-ref">GetRemoteTransferContentsData</span>, <span class="xref std std-ref">GetRemoteTransferContentsDataFile</span>, <span class="xref std std-ref">GetRemoteTransferContentsCompressedData</span>, <span class="xref std std-ref">GetRemoteTransferContentsCompressedDataFile</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnNotifyRemoteTransferResult.html#controlgetremotetransfercontentsdatafile-callbak"><span class="xref std std-ref">ControlGetRemoteTransferContentsDataFile</span> callbak</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../status_code_error/status_code_error.html#event-list-onwarningext">Event List - OnWarningExt</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../status_code_error/OnWarningExt.html">OnWarningExt event</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#sdie-afstatus">SDIE_AFStatus</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#sdie-operationresults">SDIE_OperationResults</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#sdie-presetptzfevent">SDIE_PresetPTZFEvent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#controlptzf-callback"><span class="xref std std-ref">ControlPTZF</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#deleteremotetransfercontentsfile-callback"><span class="xref std std-ref">DeleteRemoteTransferContentsFile</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#downloadscenefile-callback"><span class="xref std std-ref">DownloadSceneFile</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#executeeframing-updateeframingarea-callback"><span class="xref std std-ref">ExecuteEframing</span>, <span class="xref std std-ref">UpdateEframingArea</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#presetptzfclear-callback"><span class="xref std std-ref">PresetPTZFClear</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#presetptzfset-callback"><span class="xref std std-ref">PresetPTZFSet</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#requeststreamsettinglist-callback"><span class="xref std std-ref">RequestStreamSettingList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#requesttimezonesetting-callback"><span class="xref std std-ref">RequestTimeZoneSetting</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#sendcommand-error-callback"><span class="xref std std-ref">SendCommand</span> error callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#setstreamsettinglist-callback"><span class="xref std std-ref">SetStreamSettingList</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#settimezonesetting-callback"><span class="xref std std-ref">SetTimeZoneSetting</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#uploadgridlinefile-callback"><span class="xref std std-ref">UploadGridLineFile</span> callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../status_code_error/OnWarningExt.html#uploadscenefile-callback"><span class="xref std std-ref">UploadSceneFile</span> callback</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tips / Trouble Shooting</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html">Tips / Trouble Shooting</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#shutter-release">Shutter Release</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#shutter-half-release-auto-focus">Shutter Half Release / Auto Focus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#device-property">Device Property</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#transfer-of-shot-images-preparation">Transfer of shot images preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#partial-transfer-size-setting">Partial transfer size setting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#selected-media-format">Selected Media Format</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#zoom-operation-zoom-scale">Zoom Operation / Zoom Scale</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#live-view">Live View</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#camera-settings-saving">Camera Settings Saving</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#focus-magnifier-setting">Focus Magnifier Setting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#about-the-monitor-disp-screen-display-for-camera-body">About the Monitor DISP(Screen Display) for camera body</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#gps-information-and-shooting-image-link">GPS information and shooting image link</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#how-to-use-focus-position-setting">How to use Focus Position Setting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#time-code-specifications-of-monitoring">Time-code specifications of Monitoring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#time-code-specifications-of-content-info">Time-code specifications of Content Info</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#invisible-display-item-on-osd-image">Invisible display item on OSD image</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tips_trouble_shooting/tips_trouble_shooting.html#notify-timing-of-shooting-timing-pre-notification">Notify timing of shooting timing pre-notification</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">More information</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/more_information.html">More information</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/more_information.html#trademarks-and-acknowledgements">Trademarks and acknowledgements</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Copyright &amp; License</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/license.html">License</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../other/license.html#sphinx-rtd-theme">sphinx-rtd-theme</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../other/license.html#sphinx-copybutton">sphinx-copybutton</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+
+        <div class="splitter"></div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Camera Remote SDK API Reference</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="device_property.html">Device Property</a></li>
+      <li class="breadcrumb-item active">CrDeviceProperty_ButtonAssignmentAssignable7</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="crdeviceproperty-buttonassignmentassignable7">
+<span id="dp-buttonassignmentassignable7"></span><h1>CrDeviceProperty_ButtonAssignmentAssignable7<a class="headerlink" href="#crdeviceproperty-buttonassignmentassignable7" title="Link to this heading">¶</a></h1>
+<p>Get/Set the Button Assignment Assignable 7</p>
+<blockquote>
+<div><p>CrDataType: <cite>CrDataType_UInt8Array</cite></p>
+</div></blockquote>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter Code</p></th>
+<th class="head"><p>Explanation</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Variable(0x00 ~ 0xFF)</p></td>
+<td><div class="line-block">
+<div class="line">The specifications of this device property are the same as <a class="reference internal" href="dp_ButtonAssignmentAssignable1.html#dp-buttonassignmentassignable1"><span class="std std-ref">CrDeviceProperty_ButtonAssignmentAssignable1</span></a>.</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="line-block">
+<div class="line">It may increase or decrease because it varies depending on the model and setting status.</div>
+<div class="line">See the <a class="reference internal" href="../api_reference/display_string.html#api-get-display-string-list"><span class="std std-ref">GetDisplayStringList</span></a> for display character.</div>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="dp_ButtonAssignmentAssignable6.html" class="btn btn-neutral float-left" title="CrDeviceProperty_ButtonAssignmentAssignable6" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="dp_ButtonAssignmentAssignable8.html" class="btn btn-neutral float-right" title="CrDeviceProperty_ButtonAssignmentAssignable8" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2025 Sony Corporation.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
